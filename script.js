@@ -20,7 +20,7 @@ const WHATSAPP_MESSAGE = "Hola! Quiero sugerir un canal para el directorio.\n\nN
 // Si lo dejás vacío, se genera automáticamente un distintivo con las iniciales.
 // ============================================================
 const DEFAULT_CHANNELS = [
-  { num:1, name:"VENEVISION", cat:"NACIONAL", url:"https://ccs-cdn1.intergoplus.tv/live7/TVES_abr/manifest.mpd", type:"hls", logo:"https://upload.wikimedia.org/wikipedia/commons/2/2c/Logotipo_de_Venevisi%C3%B3n_%28alternate_blue_version%29.svg", color:"#f4c400" },
+  { num:1, name:"VENEVISION", cat:"NACIONAL", url:"https://datalink-live1.boldmss.com/VENEVISION/VENEVISION.isml/VENEVISION.mpd", type:"hls", logo:"https://upload.wikimedia.org/wikipedia/commons/2/2c/Logotipo_de_Venevisi%C3%B3n_%28alternate_blue_version%29.svg", color:"#f4c400" },
   { num:2, name:"TVES", cat:"NACIONAL", url:"https://datalink-live1.boldmss.com/TVES/TVES.isml/TVES.mpd", type:"dash", logo:"https://upload.wikimedia.org/wikipedia/commons/f/fd/TVes_logo.PNG", color:"#ffe066" },
   { num:3, name:"TELE SUR", cat:"NACIONAL", url:"https://datalink-live1.boldmss.com/TELESUr/TELESUr.isml/TELESUr.mpd", type:"dash", logo:"https://static.wikia.nocookie.net/logopedia/images/b/b1/Logo_de_telesur_2005-2011.png/revision/latest?cb=20210308032446&path-prefix=es", color:"#caa200" },
   { num:4, name:"GLOBOVISION", cat:"NACIONAL", url:"https://datalink-live1.boldmss.com/GLOBOVISION/GLOBOVISION.isml/GLOBOVISION.mpd", type:"dash", logo:"https://upload.wikimedia.org/wikipedia/commons/c/c0/Logo-Globovisi%C3%B3n.png", color:"#f4c400" },
